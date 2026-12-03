@@ -16,7 +16,7 @@ Hate/love relationship with AI.
 
 ## Open Source
 
-### [100× Engineer](https://github.com/DeadInternetStudios/100x-engineer-skill)
+### [100x Engineer](https://github.com/DeadInternetStudios/100x-engineer-skill)
 
 [![GitHub Stars](https://img.shields.io/github/stars/DeadInternetStudios/100x-engineer-skill?style=flat-square&color=white)](https://github.com/DeadInternetStudios/100x-engineer-skill/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/DeadInternetStudios/100x-engineer-skill?style=flat-square&color=white)](https://github.com/DeadInternetStudios/100x-engineer-skill/forks)
@@ -41,7 +41,7 @@ Open-sourced in November 2026.
 
 ## What's next?
 
-100× is just the beginning.
+100x is just the beginning.
 
 ## Sponsors wanted
 
@@ -49,8 +49,8 @@ My skills are free, open source and built by one person. They are not free to ru
 
 The costs come from keeping the skills honest:
 
-- **Inference.** Every judge round of 100× Engineer calls a second frontier model, and so does every bake-off, the blind test of the skill against the same agent without it.
-- **Testing.** Every pull request to 100× Engineer runs on macOS, Linux and Windows and on two versions of Node, and its parsers are fuzzed every week.
+- **Inference.** Every judge round of 100x Engineer calls a second frontier model, and so does every bake-off, the blind test of the skill against the same agent without it.
+- **Testing.** Every pull request to 100x Engineer runs on macOS, Linux and Windows and on two versions of Node, and its parsers are fuzzed every week.
 - **CI/CD.** The pipelines that scan, build and release it, so a release can be traced to the commit it came from.
 - **The rest.** Everything else it takes to keep up with each new model and each new agent app.
 
