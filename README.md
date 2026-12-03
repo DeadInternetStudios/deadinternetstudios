@@ -3,6 +3,10 @@
 
 **An internet full of AI slop. I'm building the opposite.**
 
+<p align="center">
+  <a href="#sponsors-wanted"><img src="img/sponsors.png" width="760" alt="Sponsors: urgently looking for sponsors. Your company's banner on all my skills. Click for details."></a>
+</p>
+
 Independent software studio building ambitious applications, games,
 engineering infrastructure, and tools for the agentic era.
 
@@ -12,7 +16,7 @@ Hate/love relationship with AI.
 
 ## Open Source
 
-### [100× Engineer](https://github.com/DeadInternetStudios/100x-engineer-skill)
+### [100x Engineer](https://github.com/DeadInternetStudios/100x-engineer-skill)
 
 [![GitHub Stars](https://img.shields.io/github/stars/DeadInternetStudios/100x-engineer-skill?style=flat-square&color=white)](https://github.com/DeadInternetStudios/100x-engineer-skill/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/DeadInternetStudios/100x-engineer-skill?style=flat-square&color=white)](https://github.com/DeadInternetStudios/100x-engineer-skill/forks)
@@ -37,7 +41,28 @@ Open-sourced in November 2026.
 
 ## What's next?
 
-100× is just the beginning.
+100x is just the beginning.
+
+## Sponsors wanted
+
+My skills are free, open source and built by one person. They are not free to run, and I am urgently looking for sponsors to help pay for them.
+
+The costs come from keeping the skills honest:
+
+- **Inference.** Every judge round of 100x Engineer calls a second frontier model, and so does every bake-off, the blind test of the skill against the same agent without it.
+- **Testing.** Every pull request to 100x Engineer runs on macOS, Linux and Windows and on two versions of Node, and its parsers are fuzzed every week.
+- **CI/CD.** The pipelines that scan, build and release it, so a release can be traced to the commit it came from.
+- **The rest.** Everything else it takes to keep up with each new model and each new agent app.
+
+### What sponsors get
+
+Your company's banner, on the README of every skill I publish, translations included, for a reasonable monthly fee.
+
+### Get in touch
+
+Email me at [numbers@deadinternet.com](mailto:numbers@deadinternet.com?subject=Sponsoring%20the%20100x%20skills) and I will send you the details.
+
+If one of my skills has saved you time, this is a direct way to keep it going. Thank you.
 
 ---
 
