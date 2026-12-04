@@ -1,7 +1,7 @@
 
 # Dead Internet Studios
 
-**An internet full of AI slop. I'm building the opposite.**
+**Death to slop.**
 
 <p align="center">
   <a href="#sponsors-wanted"><img src="img/sponsors.png" width="760" alt="Sponsors: urgently looking for sponsors. Your company's banner on all my skills. Click for details."></a>
