@@ -4,7 +4,7 @@
 **Death to slop.**
 
 <p align="center">
-  <a href="#sponsors-wanted"><img src="img/sponsors.png" width="760" alt="Sponsors: urgently looking for sponsors. Your company's banner on all my skills. Click for details."></a>
+  <a href="#sponsors-wanted"><img src="img/sponsors.png" width="760" alt="Sponsors: looking for sponsors. Your company's banner on all my skills. Click for details."></a>
 </p>
 
 Independent software studio building ambitious applications, games,
@@ -45,7 +45,7 @@ Open-sourced in November 2026.
 
 ## Sponsors wanted
 
-My skills are free, open source and built by one person. They are not free to run, and I am urgently looking for sponsors to help pay for them.
+My skills are free, open source and built by one person. They are not free to run, and I am looking for sponsors to help pay for them.
 
 The costs come from keeping the skills honest:
 
