@@ -16,7 +16,13 @@ Hate/love relationship with AI.
 
 ## Open Source
 
-All skills live in [Dead Internet Skills](https://github.com/DeadInternetStudios/dead-internet-skills).
+### [Dead Internet Skills](https://github.com/DeadInternetStudios/dead-internet-skills)
+
+[![GitHub Stars](https://img.shields.io/github/stars/DeadInternetStudios/dead-internet-skills?style=flat-square&color=white)](https://github.com/DeadInternetStudios/dead-internet-skills/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/DeadInternetStudios/dead-internet-skills?style=flat-square&color=white)](https://github.com/DeadInternetStudios/dead-internet-skills/forks)
+[![License](https://img.shields.io/github/license/DeadInternetStudios/dead-internet-skills?style=flat-square&color=white)](https://github.com/DeadInternetStudios/dead-internet-skills/blob/main/LICENSE)
+
+Skills from Dead Internet Studios.
 
 ### [100x Engineer](https://github.com/DeadInternetStudios/100x-engineer-skill)
 
@@ -35,6 +41,10 @@ Open-sourced in November 2026.
 **No more "almost works" agentic coding.**
 
 ### [Unslop Godot](https://github.com/DeadInternetStudios/unslop-godot)
+
+[![GitHub Stars](https://img.shields.io/github/stars/DeadInternetStudios/unslop-godot?style=flat-square&color=white)](https://github.com/DeadInternetStudios/unslop-godot/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/DeadInternetStudios/unslop-godot?style=flat-square&color=white)](https://github.com/DeadInternetStudios/unslop-godot/forks)
+[![License](https://img.shields.io/github/license/DeadInternetStudios/unslop-godot?style=flat-square&color=white)](https://github.com/DeadInternetStudios/unslop-godot/blob/main/LICENSE)
 
 The first skill in the Unslop portfolio. It finds broken GDScript and scene
 connections in Godot 4, then tests fixes in a copy of your game with Codex,
