@@ -16,6 +16,8 @@ Hate/love relationship with AI.
 
 ## Open Source
 
+All skills live in [Dead Internet Skills](https://github.com/DeadInternetStudios/dead-internet-skills).
+
 ### [100x Engineer](https://github.com/DeadInternetStudios/100x-engineer-skill)
 
 [![GitHub Stars](https://img.shields.io/github/stars/DeadInternetStudios/100x-engineer-skill?style=flat-square&color=white)](https://github.com/DeadInternetStudios/100x-engineer-skill/stargazers)
@@ -31,6 +33,12 @@ Built, used, and refined since the release of Claude Opus 4 in May 2025.
 Open-sourced in November 2026.
 
 **No more "almost works" agentic coding.**
+
+### [Unslop Godot](https://github.com/DeadInternetStudios/unslop-godot)
+
+The first skill in the Unslop portfolio. It finds broken GDScript and scene
+connections in Godot 4, then tests fixes in a copy of your game with Codex,
+Claude Code, or Cursor.
 
 ## Philosophy
 
